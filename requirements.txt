@@ -1,0 +1,17 @@
+# Core dependencies for Human-Venus inference and 12-benchmark evaluation
+# Note: requires a `transformers` version with Qwen3.5 (and FineGrainedFP8 for FP8) support.
+torch>=2.5.0
+transformers>=4.57.0
+accelerate>=1.0.0
+safetensors>=0.4.5
+Pillow>=10.0.0
+numpy>=1.24.0
+av>=12.0.0
+decord>=0.6.0
+imageio>=2.34.0
+
+# Optional dependencies for Human-MME semantic scoring (`evaluation/Human-MME.py --score`):
+# scipy>=1.11.0
+# nltk>=3.8.1
+# bert-score>=0.3.13
+# sentence-transformers>=3.0.0

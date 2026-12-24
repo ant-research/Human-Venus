@@ -1,0 +1,6 @@
+{
+  "Charades": "/datasets/Charades",
+  "Ego4D": "/datasets/ego4d/v2/clips",
+  "VidOR": "/datasets/VidOR",
+  "MEVID": "/datasets/MEVID"
+}

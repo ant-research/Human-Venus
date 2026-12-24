@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+title: "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding"
+message: "If you find Human-Venus or Individua useful in your research, please cite our technical report."
+type: software
+authors:
+  - family-names: Yi
+    given-names: Xiaoyang
+  - family-names: Zhang
+    given-names: Wei
+  - family-names: Guo
+    given-names: Qi
+  - family-names: Zeng
+    given-names: Xiang
+  - family-names: Niu
+    given-names: Tong
+  - family-names: Huang
+    given-names: Yuge
+  - family-names: Liu
+    given-names: Jian
+  - family-names: Wang
+    given-names: Weiqiang
+repository-code: "https://github.com/ant-research/Human-Venus"
+url: "https://arxiv.org/abs/2612.32047"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding"
+  authors:
+    - family-names: Yi
+      given-names: Xiaoyang
+    - family-names: Zhang
+      given-names: Wei
+    - family-names: Guo
+      given-names: Qi
+    - family-names: Zeng
+      given-names: Xiang
+    - family-names: Niu
+      given-names: Tong
+    - family-names: Huang
+      given-names: Yuge
+    - family-names: Liu
+      given-names: Jian
+    - family-names: Wang
+      given-names: Weiqiang
+  journal: "arXiv preprint arXiv:2612.32047"
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2612.32047"
+      description: "arXiv preprint"
+  url: "https://arxiv.org/abs/2612.32047"

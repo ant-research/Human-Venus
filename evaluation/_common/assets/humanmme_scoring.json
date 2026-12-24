@@ -1,0 +1,332 @@
+{
+  "question_type_scalars": {
+    "face_grounding": {
+      "n": 757,
+      "answer_type": "bbox",
+      "primary_components": [
+        {
+          "name": "bbox_mean_iou",
+          "denominator": "all 757"
+        }
+      ],
+      "scalar": "bbox_mean_iou"
+    },
+    "face_choice": {
+      "n": 1780,
+      "answer_type": "choice",
+      "primary_components": [
+        {
+          "name": "choice_accuracy",
+          "denominator": "all 1780"
+        }
+      ],
+      "scalar": "choice_accuracy"
+    },
+    "body_grounding": {
+      "n": 677,
+      "answer_type": "bbox",
+      "primary_components": [
+        {
+          "name": "bbox_mean_iou",
+          "denominator": "all 677"
+        }
+      ],
+      "scalar": "bbox_mean_iou"
+    },
+    "cloth_choice": {
+      "n": 431,
+      "answer_type": "choice",
+      "primary_components": [
+        {
+          "name": "choice_accuracy",
+          "denominator": "all 431"
+        }
+      ],
+      "scalar": "choice_accuracy"
+    },
+    "open_clothing": {
+      "n": 349,
+      "answer_type": "blank",
+      "primary_components": [
+        {
+          "name": "short_answer_composite",
+          "denominator": "all 349"
+        }
+      ],
+      "scalar": "short_answer_composite"
+    },
+    "hoi_grounding": {
+      "n": 762,
+      "answer_type": "bbox",
+      "primary_components": [
+        {
+          "name": "bbox_mean_iou",
+          "denominator": "all 762"
+        }
+      ],
+      "scalar": "bbox_mean_iou"
+    },
+    "hoi_choice": {
+      "n": 1280,
+      "answer_type": "choice",
+      "primary_components": [
+        {
+          "name": "choice_accuracy",
+          "denominator": "all 1280"
+        }
+      ],
+      "scalar": "choice_accuracy"
+    },
+    "open_hoi": {
+      "n": 465,
+      "answer_type": "blank",
+      "primary_components": [
+        {
+          "name": "short_answer_composite",
+          "denominator": "all 465"
+        }
+      ],
+      "scalar": "short_answer_composite"
+    },
+    "multiface": {
+      "n": 533,
+      "answer_type": "sequence",
+      "primary_components": [
+        {
+          "name": "normalized_kendall_tau",
+          "denominator": "all 533"
+        }
+      ],
+      "scalar": "normalized_kendall_tau"
+    },
+    "multiclothing": {
+      "n": 1087,
+      "answer_type": "sequence",
+      "primary_components": [
+        {
+          "name": "normalized_kendall_tau",
+          "denominator": "all 1087"
+        }
+      ],
+      "scalar": "normalized_kendall_tau"
+    },
+    "multihoi": {
+      "n": 1372,
+      "answer_type": "choice",
+      "primary_components": [
+        {
+          "name": "choice_accuracy",
+          "denominator": "all 1372"
+        }
+      ],
+      "scalar": "choice_accuracy"
+    },
+    "identify-grounding": {
+      "n": 1011,
+      "answer_type": "bbox",
+      "primary_components": [
+        {
+          "name": "bbox_mean_iou",
+          "denominator": "all 1011"
+        }
+      ],
+      "scalar": "bbox_mean_iou"
+    },
+    "identify-choice": {
+      "n": 1895,
+      "answer_type": "choice",
+      "primary_components": [
+        {
+          "name": "choice_accuracy",
+          "denominator": "all 1895"
+        }
+      ],
+      "scalar": "choice_accuracy"
+    },
+    "identify-blank": {
+      "n": 1354,
+      "answer_type": "blank",
+      "primary_components": [
+        {
+          "name": "short_answer_composite",
+          "denominator": "all 1354"
+        }
+      ],
+      "scalar": "short_answer_composite"
+    },
+    "identify-open_grounding": {
+      "n": 689,
+      "answer_type": "open_hoi",
+      "primary_components": [
+        {
+          "name": "object_short_answer_composite",
+          "denominator": "all 689"
+        },
+        {
+          "name": "bbox_mean_iou",
+          "denominator": "all 689"
+        }
+      ],
+      "scalar": "equal_macro(primary_components)"
+    },
+    "identify-tf_grounding": {
+      "n": 1128,
+      "answer_type": "tf_bbox",
+      "primary_components": [
+        {
+          "name": "judgement_f1",
+          "denominator": "all 1128"
+        },
+        {
+          "name": "positive_bbox_mean_iou",
+          "denominator": "locked ground-truth-positive subset of the 1128"
+        }
+      ],
+      "scalar": "equal_macro(primary_components)"
+    },
+    "identify-tf_blank": {
+      "n": 2143,
+      "answer_type": "tf_blank",
+      "primary_components": [
+        {
+          "name": "judgement_f1",
+          "denominator": "all 2143"
+        },
+        {
+          "name": "positive_short_answer_composite",
+          "denominator": "locked ground-truth-positive subset of the 2143"
+        }
+      ],
+      "scalar": "equal_macro(primary_components)"
+    },
+    "common_choice": {
+      "n": 639,
+      "answer_type": "choice",
+      "primary_components": [
+        {
+          "name": "choice_accuracy",
+          "denominator": "all 639"
+        }
+      ],
+      "scalar": "choice_accuracy"
+    },
+    "intention": {
+      "n": 496,
+      "answer_type": "choice",
+      "primary_components": [
+        {
+          "name": "choice_accuracy",
+          "denominator": "all 496"
+        }
+      ],
+      "scalar": "choice_accuracy"
+    },
+    "causal::past": {
+      "n": 478,
+      "released_q_type": "causal",
+      "answer_type": "double_choice",
+      "primary_components": [
+        {
+          "name": "past_choice_accuracy",
+          "denominator": "all 478"
+        }
+      ],
+      "scalar": "past_choice_accuracy"
+    },
+    "causal::future": {
+      "n": 478,
+      "released_q_type": "causal",
+      "answer_type": "double_choice",
+      "primary_components": [
+        {
+          "name": "future_choice_accuracy",
+          "denominator": "all 478"
+        }
+      ],
+      "scalar": "future_choice_accuracy"
+    },
+    "emotion": {
+      "n": 619,
+      "answer_type": "choice",
+      "primary_components": [
+        {
+          "name": "choice_accuracy",
+          "denominator": "all 619"
+        }
+      ],
+      "scalar": "choice_accuracy"
+    }
+  },
+  "dimensions": {
+    "FU": {
+      "name": "Face Understanding",
+      "members": [
+        "face_grounding",
+        "face_choice"
+      ],
+      "aggregation": "equal macro"
+    },
+    "BU": {
+      "name": "Body Understanding",
+      "members": [
+        "body_grounding",
+        "cloth_choice",
+        "open_clothing"
+      ],
+      "aggregation": "equal macro"
+    },
+    "HU": {
+      "name": "HOI Understanding",
+      "members": [
+        "hoi_grounding",
+        "hoi_choice",
+        "open_hoi"
+      ],
+      "aggregation": "equal macro"
+    },
+    "MIU": {
+      "name": "Multi-Image Understanding",
+      "members": [
+        "multiface",
+        "multiclothing",
+        "multihoi"
+      ],
+      "aggregation": "equal macro"
+    },
+    "MPR": {
+      "name": "Multi-Person Reasoning",
+      "members": [
+        "identify-grounding",
+        "identify-choice",
+        "identify-blank",
+        "identify-open_grounding",
+        "identify-tf_grounding",
+        "identify-tf_blank",
+        "common_choice"
+      ],
+      "aggregation": "equal macro"
+    },
+    "ID": {
+      "name": "Intention Discrimination",
+      "members": [
+        "intention"
+      ],
+      "aggregation": "equal macro"
+    },
+    "CD": {
+      "name": "Causal Discrimination",
+      "members": [
+        "causal::past",
+        "causal::future"
+      ],
+      "aggregation": "equal macro"
+    },
+    "ED": {
+      "name": "Emotion Discrimination",
+      "members": [
+        "emotion"
+      ],
+      "aggregation": "equal macro"
+    }
+  }
+}

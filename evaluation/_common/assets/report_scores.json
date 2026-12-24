@@ -1,0 +1,65 @@
+{
+  "model": "Human-Venus",
+  "benchmarks": {
+    "haic": {
+      "script": "HAIC.py",
+      "expected": 2000,
+      "target_percent": 73.5
+    },
+    "motionbench": {
+      "script": "MotionBench.py",
+      "expected": 4018,
+      "target_percent": 69.11
+    },
+    "humanvbench": {
+      "script": "HumanVBench.py",
+      "expected": 1923,
+      "target_percent": 66.51
+    },
+    "nextqa": {
+      "script": "NExT-QA.py",
+      "expected": 8564,
+      "target_percent": 87.21
+    },
+    "intentbench": {
+      "script": "IntentBench.py",
+      "expected": 2689,
+      "target_percent": 66.6
+    },
+    "individua": {
+      "script": "Individua.py",
+      "expected": 5000,
+      "target_percent": 66.51
+    },
+    "favor": {
+      "script": "FAVOR.py",
+      "expected": 8184,
+      "target_percent": 66.2
+    },
+    "humansense": {
+      "script": "HumanSense.py",
+      "expected": 3291,
+      "target_percent": 68.64
+    },
+    "mvbench": {
+      "script": "MVBench.py",
+      "expected": 4000,
+      "target_percent": 76.88
+    },
+    "perception_test": {
+      "script": "PerceptionTest.py",
+      "expected": 19140,
+      "target_percent": 83.78
+    },
+    "video_holmes": {
+      "script": "Video-Holmes.py",
+      "expected": 1837,
+      "target_percent": 52.75
+    },
+    "human_mme_project_8D": {
+      "script": "Human-MME.py",
+      "expected": 19945,
+      "target_percent": 78.69
+    }
+  }
+}

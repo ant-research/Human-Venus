@@ -1,0 +1,37 @@
+# Local prepared media & upstream datasets (never commit raw media)
+Individua-data/
+datasets/
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.jpg
+*.jpeg
+*.png
+!assets/*.png
+*.webp
+
+# Evaluation outputs
+outputs/
+predictions*.jsonl
+raw*.jsonl
+scores*.json
+
+# Model checkpoints & archives
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.zip
+*.tar
+*.tar.gz
+
+# Python / OS / IDE
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/

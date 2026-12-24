@@ -1,0 +1,206 @@
+{
+  "items": 5000,
+  "dimension_counts": {
+    "PIB": 1000,
+    "ISP": 1000,
+    "TBM": 1000,
+    "HIM": 1000,
+    "ICR": 1000
+  },
+  "subtask_counts": {
+    "PIB-1": 500,
+    "PIB-2": 400,
+    "PIB-3": 100,
+    "ISP-1": 300,
+    "ISP-2": 250,
+    "ISP-3": 250,
+    "ISP-4": 200,
+    "TBM-1": 300,
+    "TBM-2": 250,
+    "TBM-3": 300,
+    "TBM-4": 150,
+    "HIM-1": 300,
+    "HIM-2": 200,
+    "HIM-3": 300,
+    "HIM-4": 200,
+    "ICR-1": 400,
+    "ICR-2": 350,
+    "ICR-3": 250
+  },
+  "task_type_counts": {
+    "single_choice": 3750,
+    "focused_caption": 950,
+    "temporal_localization": 300
+  },
+  "source_counts": {
+    "Charades+ActionGenome": 1983,
+    "Ego4D": 745,
+    "VidOR": 1272,
+    "MEVID": 1000
+  },
+  "unique_referenced_media": 3811,
+  "name": "Individua",
+  "media_included": false,
+  "answers_included": true,
+  "required_source_files": 3046,
+  "framework": "Identity-Aware Human Understanding",
+  "dimension_order": [
+    "PIB",
+    "ISP",
+    "TBM",
+    "HIM",
+    "ICR"
+  ],
+  "dimension_names": {
+    "PIB": "Persistent Identity Binding",
+    "ISP": "Instantaneous State Perception",
+    "TBM": "Temporal Behavior Modeling",
+    "HIM": "Human Interaction Modeling",
+    "ICR": "Intent and Contextual Reasoning"
+  },
+  "subtask_names": {
+    "PIB-1": "Matching across observations",
+    "PIB-2": "Pairwise identity judgments",
+    "PIB-3": "Identity continuity over time",
+    "ISP-1": "Holding and contact",
+    "ISP-2": "Posture and local state",
+    "ISP-3": "Attention and spatial relations",
+    "ISP-4": "Appearance and scene context",
+    "TBM-1": "Actions within an interval",
+    "TBM-2": "Order of actions",
+    "TBM-3": "Temporal localization",
+    "TBM-4": "Repetition and state changes",
+    "HIM-1": "Directed person–object relations",
+    "HIM-2": "Changes in person–object relations",
+    "HIM-3": "Direction of interpersonal actions",
+    "HIM-4": "Participant roles and responses",
+    "ICR-1": "Immediate goals",
+    "ICR-2": "Enabling conditions and action dependencies",
+    "ICR-3": "Outcomes and counterfactuals"
+  },
+  "subtask_descriptions": {
+    "PIB-1": "Reference person and visible candidates",
+    "PIB-2": "Whether the pair depicts one person",
+    "PIB-3": "First mismatch along an ordered path",
+    "ISP-1": "Contact of the marked person and object",
+    "ISP-2": "Local pose or body configuration",
+    "ISP-3": "Direction of gaze or spatial position",
+    "ISP-4": "Visible attributes of the given person",
+    "TBM-1": "Action tied to a specified time span",
+    "TBM-2": "Relative order of two or more actions",
+    "TBM-3": "Start and end of the target action",
+    "TBM-4": "Repeated act or change between states",
+    "HIM-1": "Subject, relation, and object instance",
+    "HIM-2": "Change in contact, attention, or position",
+    "HIM-3": "Initiator and recipient of the action",
+    "HIM-4": "Who responds to whom and in what order",
+    "ICR-1": "Purpose supported by later behavior",
+    "ICR-2": "Earlier state or action enabling the next step",
+    "ICR-3": "Observed outcome or one altered condition"
+  },
+  "subtask_task_type_counts": {
+    "PIB-1": {
+      "single_choice": 500,
+      "focused_caption": 0,
+      "temporal_localization": 0
+    },
+    "PIB-2": {
+      "single_choice": 400,
+      "focused_caption": 0,
+      "temporal_localization": 0
+    },
+    "PIB-3": {
+      "single_choice": 100,
+      "focused_caption": 0,
+      "temporal_localization": 0
+    },
+    "ISP-1": {
+      "single_choice": 200,
+      "focused_caption": 100,
+      "temporal_localization": 0
+    },
+    "ISP-2": {
+      "single_choice": 200,
+      "focused_caption": 50,
+      "temporal_localization": 0
+    },
+    "ISP-3": {
+      "single_choice": 150,
+      "focused_caption": 100,
+      "temporal_localization": 0
+    },
+    "ISP-4": {
+      "single_choice": 150,
+      "focused_caption": 50,
+      "temporal_localization": 0
+    },
+    "TBM-1": {
+      "single_choice": 250,
+      "focused_caption": 50,
+      "temporal_localization": 0
+    },
+    "TBM-2": {
+      "single_choice": 150,
+      "focused_caption": 100,
+      "temporal_localization": 0
+    },
+    "TBM-3": {
+      "single_choice": 0,
+      "focused_caption": 0,
+      "temporal_localization": 300
+    },
+    "TBM-4": {
+      "single_choice": 150,
+      "focused_caption": 0,
+      "temporal_localization": 0
+    },
+    "HIM-1": {
+      "single_choice": 200,
+      "focused_caption": 100,
+      "temporal_localization": 0
+    },
+    "HIM-2": {
+      "single_choice": 150,
+      "focused_caption": 50,
+      "temporal_localization": 0
+    },
+    "HIM-3": {
+      "single_choice": 200,
+      "focused_caption": 100,
+      "temporal_localization": 0
+    },
+    "HIM-4": {
+      "single_choice": 150,
+      "focused_caption": 50,
+      "temporal_localization": 0
+    },
+    "ICR-1": {
+      "single_choice": 320,
+      "focused_caption": 80,
+      "temporal_localization": 0
+    },
+    "ICR-2": {
+      "single_choice": 280,
+      "focused_caption": 70,
+      "temporal_localization": 0
+    },
+    "ICR-3": {
+      "single_choice": 200,
+      "focused_caption": 50,
+      "temporal_localization": 0
+    }
+  },
+  "framework_name_zh": "身份感知型人物理解体系",
+  "dimension_names_zh": {
+    "PIB": "持续身份绑定",
+    "ISP": "即时状态感知",
+    "TBM": "时序行为建模",
+    "HIM": "人物交互建模",
+    "ICR": "意图与情境推理"
+  },
+  "task_type_names": {
+    "single_choice": "Multiple choice",
+    "focused_caption": "Focused description",
+    "temporal_localization": "Temporal localization"
+  }
+}

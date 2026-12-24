@@ -1,0 +1,32 @@
+Individua Benchmark Package
+Copyright 2026 Ant Group
+
+This package distributes original benchmark scripts (prepare.py, inference.py,
+evaluate.py), question/answer annotations (data/questions.jsonl, data/answers.jsonl),
+summary statistics (data/info.json), and media reconstruction recipes (data/media.json).
+
+NO ORIGINAL MEDIA DISTRIBUTED
+-----------------------------
+This repository does NOT host, bundle, or redistribute any raw images or videos.
+All underlying visual media remain the property of their respective copyright
+holders and must be obtained directly from the original dataset providers under
+their respective license agreements:
+
+  1. Charades (Allen Institute for AI)
+     https://prior.allenai.org/projects/charades
+  2. Action Genome
+     https://github.com/JingweiJ/ActionGenome
+  3. VidOR
+     https://xdshang.github.io/docs/vidor.html
+  4. Ego4D (Ego4D Consortium)
+     https://ego4d-data.org/
+  5. MEVID (Kitware)
+     https://github.com/Kitware/MEVID
+
+THIRD-PARTY TERMS AND USAGE NOTICE
+----------------------------------
+Because the benchmark annotations and reconstruction coordinates reference and
+build upon the above academic datasets (several of which restrict use to
+non-commercial academic research, such as Charades, Action Genome, and Ego4D),
+users who reconstruct and evaluate on Individua MUST comply with all applicable
+license terms and access restrictions of each upstream dataset provider.
