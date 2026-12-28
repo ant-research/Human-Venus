@@ -60,6 +60,12 @@ Human-Venus 将多源标注串联为以个体为中心的证据链（构建超�
 Human-Venus 在 **Individua** 总榜及 8 个公开以人为中心基准中的 7 个排名第一（领先主流开源与闭源模型），同时在 3 个通用视频理解基准上全部超越 `Qwen3.5-27B` 基座：
 
 <p align="center">
+  <a href="https://paperswithcode.co/api/v1/papers/2612.32047/leaderboard-badge-link?eval=55102"><img src="https://paperswithcode.co/api/v1/papers/2612.32047/leaderboard-badge.svg?eval=55102&live=1" alt="Papers with Code: SOTA on FAVOR-Bench" /></a>
+  <a href="https://paperswithcode.co/api/v1/papers/2612.32047/leaderboard-badge-link?eval=55101"><img src="https://paperswithcode.co/api/v1/papers/2612.32047/leaderboard-badge.svg?eval=55101&live=1" alt="Papers with Code: SOTA on MotionBench" /></a>
+  <a href="https://paperswithcode.co/api/v1/papers/2612.32047/leaderboard-badge-link?eval=55103"><img src="https://paperswithcode.co/api/v1/papers/2612.32047/leaderboard-badge.svg?eval=55103&live=1" alt="Papers with Code: SOTA on NExT-QA" /></a>
+</p>
+
+<p align="center">
   <img src="assets/paper-results.png" width="96%" alt="Human-Venus 在 8 个公开人本基准与 Individua 五维上的雷达对比图" /><br />
   <sub>图 1. 8 个公开以人为中心基准（左）与 Individua 五大维度（右）成绩对比。</sub>
 </p>

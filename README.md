@@ -58,6 +58,12 @@ Human-Venus links annotations from diverse sources into person-specific evidence
 Human-Venus ranks first overall on **Individua** and on seven of eight public human-centric benchmarks—ahead of leading open-source and closed-source models—while outperforming its `Qwen3.5-27B` base model on all three general video benchmarks:
 
 <p align="center">
+  <a href="https://paperswithcode.co/api/v1/papers/2612.32047/leaderboard-badge-link?eval=55102"><img src="https://paperswithcode.co/api/v1/papers/2612.32047/leaderboard-badge.svg?eval=55102&live=1" alt="Papers with Code: SOTA on FAVOR-Bench" /></a>
+  <a href="https://paperswithcode.co/api/v1/papers/2612.32047/leaderboard-badge-link?eval=55101"><img src="https://paperswithcode.co/api/v1/papers/2612.32047/leaderboard-badge.svg?eval=55101&live=1" alt="Papers with Code: SOTA on MotionBench" /></a>
+  <a href="https://paperswithcode.co/api/v1/papers/2612.32047/leaderboard-badge-link?eval=55103"><img src="https://paperswithcode.co/api/v1/papers/2612.32047/leaderboard-badge.svg?eval=55103&live=1" alt="Papers with Code: SOTA on NExT-QA" /></a>
+</p>
+
+<p align="center">
   <img src="assets/paper-results.png" width="96%" alt="Human-Venus benchmark radar plots across eight public human-centric benchmarks and five Individua dimensions" /><br />
   <sub>Figure 1. Performance across eight public human-centric benchmarks (left) and the five dimensions of Individua (right).</sub>
 </p>
